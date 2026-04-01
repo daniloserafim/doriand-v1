@@ -1,0 +1,153 @@
+[
+  {
+    "id": "hearthclad_squire",
+    "name": "Hearthclad Squire",
+    "family": "creature",
+    "level": 1,
+    "cost": 2,
+    "order": "cinder_crown",
+    "class_emblems": ["martial", "civic"],
+    "size": "medium",
+    "morphology": {
+      "features": ["biped", "humanoid", "armored"],
+      "slots": {"grip": 2, "focus": 0, "armor": 1, "relic": 1}
+    },
+    "text": "A disciplined front-line retainer who thrives with fortress support.",
+    "aliases": ["Hearthclad-Squire"]
+  },
+  {
+    "id": "emberpeak_raider",
+    "name": "Emberpeak Raider",
+    "family": "creature",
+    "level": 1,
+    "cost": 3,
+    "order": "cinder_crown",
+    "class_emblems": ["martial", "wild"],
+    "size": "medium",
+    "morphology": {
+      "features": ["biped", "beastkin", "fast"],
+      "slots": {"grip": 2, "focus": 0, "armor": 1, "relic": 0}
+    },
+    "text": "A red-line skirmisher built for risk-heavy attacks."
+  },
+  {
+    "id": "tideglass_courier",
+    "name": "Tideglass Courier",
+    "family": "creature",
+    "level": 1,
+    "cost": 2,
+    "order": "tide_union",
+    "class_emblems": ["civic", "craft"],
+    "size": "small",
+    "morphology": {
+      "features": ["biped", "amphibious", "nimble"],
+      "slots": {"grip": 1, "focus": 1, "armor": 0, "relic": 1}
+    },
+    "text": "An agile carrier that excels at moving tools and messages."
+  },
+  {
+    "id": "grovebound_keeper",
+    "name": "Grovebound Keeper",
+    "family": "creature",
+    "level": 1,
+    "cost": 3,
+    "order": "verdant_houses",
+    "class_emblems": ["wild", "mystic"],
+    "size": "medium",
+    "morphology": {
+      "features": ["biped", "rootmarked", "warden"],
+      "slots": {"grip": 1, "focus": 1, "armor": 1, "relic": 0}
+    },
+    "text": "A patient guardian tuned to long games and resource stability."
+  },
+  {
+    "id": "aurora_cantor",
+    "name": "Aurora Cantor",
+    "family": "creature",
+    "level": 1,
+    "cost": 3,
+    "order": "aurora_conclave",
+    "class_emblems": ["mystic", "civic"],
+    "size": "medium",
+    "morphology": {
+      "features": ["biped", "humanoid", "radiant"],
+      "slots": {"grip": 1, "focus": 2, "armor": 0, "relic": 1}
+    },
+    "text": "A battlefield singer who channels rituals through ordered ranks."
+  },
+  {
+    "id": "obsidian_tracker",
+    "name": "Obsidian Tracker",
+    "family": "creature",
+    "level": 1,
+    "cost": 2,
+    "order": "obsidian_circle",
+    "class_emblems": ["shadow", "wild", "mystic"],
+    "size": "medium",
+    "morphology": {
+      "features": ["biped", "predatory", "stealth"],
+      "slots": {"grip": 2, "focus": 0, "armor": 1, "relic": 0}
+    },
+    "text": "A low-profile hunter with room for aggressive equipment."
+  },
+  {
+    "id": "gilded_envoy",
+    "name": "Gilded Envoy",
+    "family": "creature",
+    "level": 1,
+    "cost": 2,
+    "order": "gilded_compass",
+    "class_emblems": ["civic", "craft"],
+    "size": "medium",
+    "morphology": {
+      "features": ["biped", "humanoid", "courtly"],
+      "slots": {"grip": 1, "focus": 1, "armor": 1, "relic": 1}
+    },
+    "text": "A diplomat-engineer who slots neatly into pact strategies."
+  },
+  {
+    "id": "brineforged_sentinel",
+    "name": "Brineforged Sentinel",
+    "family": "creature",
+    "level": 1,
+    "cost": 4,
+    "order": "tide_union",
+    "class_emblems": ["martial", "craft"],
+    "size": "large",
+    "morphology": {
+      "features": ["construct", "amphibious", "heavy"],
+      "slots": {"grip": 2, "focus": 1, "armor": 2, "relic": 0}
+    },
+    "text": "A plated guardian with the mass to carry full-size armaments."
+  },
+  {
+    "id": "ashwing_drake",
+    "name": "Ashwing Drake",
+    "family": "creature",
+    "level": 1,
+    "cost": 4,
+    "order": "cinder_crown",
+    "class_emblems": ["wild", "mystic"],
+    "size": "large",
+    "morphology": {
+      "features": ["flying", "beast", "emberblooded"],
+      "slots": {"grip": 0, "focus": 1, "armor": 1, "relic": 0}
+    },
+    "text": "An aerial threat that trades hand slots for raw elemental access."
+  },
+  {
+    "id": "rootmaw_hulker",
+    "name": "Rootmaw Hulker",
+    "family": "creature",
+    "level": 1,
+    "cost": 4,
+    "order": "verdant_houses",
+    "class_emblems": ["wild", "martial"],
+    "size": "large",
+    "morphology": {
+      "features": ["beast", "burrowing", "massive"],
+      "slots": {"grip": 1, "focus": 0, "armor": 2, "relic": 0}
+    },
+    "text": "A siege-minded beast that rewards fortress-centric support."
+  }
+]

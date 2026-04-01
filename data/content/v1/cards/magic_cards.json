@@ -1,0 +1,22 @@
+[
+  {"id":"survey","name":"Survey","family":"magic","level":1,"cost":1,"timing":"main","required_class_emblems":["civic"],"text":"Reveal and inspect a nearby tile."},
+  {"id":"barter","name":"Barter","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["craft"],"text":"Exchange one resource type for another.","aliases":["BARTER"]},
+  {"id":"scout","name":"Scout","family":"magic","level":1,"cost":1,"timing":"main","required_class_emblems":["wild"],"text":"Improve expedition positioning."},
+  {"id":"charter","name":"Charter","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["civic"],"text":"Stabilize a new holding."},
+  {"id":"levy","name":"Levy","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["martial"],"text":"Raise local support for your strongholds."},
+  {"id":"harvest_rite","name":"Harvest Rite","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["mystic"],"text":"Improve the value of a production window."},
+  {"id":"tithe","name":"Tithe","family":"magic","level":1,"cost":1,"timing":"main","required_class_emblems":["civic"],"text":"Collect favor from your controlled lands."},
+  {"id":"banner_march","name":"Banner March","family":"magic","level":1,"cost":3,"timing":"main","required_class_emblems":["martial","civic"],"text":"Commit to an aggressive domain push."},
+  {"id":"forge_bond","name":"Forge Bond","family":"magic","level":1,"cost":3,"timing":"main","required_class_emblems":["craft"],"text":"Bind a resource network more tightly."},
+  {"id":"supply_cache","name":"Supply Cache","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["craft"],"text":"Set aside a reserve for a later push."},
+  {"id":"omenscribe","name":"Omenscribe","family":"magic","level":1,"cost":3,"timing":"main","required_class_emblems":["mystic"],"text":"Read the next wave of omens before it breaks."},
+  {"id":"border_tax","name":"Border Tax","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["civic"],"text":"Extract value from a tense frontier."},
+  {"id":"royal_claim","name":"Royal Claim","family":"magic","level":1,"cost":4,"timing":"main","required_class_emblems":["civic"],"required_order":"gilded_compass","text":"Assert a decisive royal entitlement."},
+  {"id":"vault_raid","name":"Vault Raid","family":"magic","level":1,"cost":4,"timing":"main","required_class_emblems":["shadow"],"text":"Push hard for a final-stage swing."},
+  {"id":"charge","name":"Charge","family":"magic","level":1,"cost":2,"timing":"combat","required_class_emblems":["martial"],"text":"Add pressure to an attack roll."},
+  {"id":"sack","name":"Sack","family":"magic","level":1,"cost":2,"timing":"combat","required_class_emblems":["shadow"],"text":"Gain extra treasure on a successful conquest."},
+  {"id":"ember_lattice","name":"Ember Lattice","family":"magic","level":1,"cost":3,"timing":"main","required_class_emblems":["mystic"],"required_order":"cinder_crown","text":"Shape furnace heat into a temporary battle grid."},
+  {"id":"moonlit_bargain","name":"Moonlit Bargain","family":"magic","level":1,"cost":3,"timing":"main","required_class_emblems":["shadow","mystic"],"required_order":"obsidian_circle","text":"Trade certainty for a sharper tactical swing."},
+  {"id":"river_omens","name":"River Omens","family":"magic","level":1,"cost":2,"timing":"main","required_class_emblems":["craft"],"required_order":"tide_union","text":"Read the current and smooth a coming draft turn."},
+  {"id":"crown_decree","name":"Crown Decree","family":"magic","level":1,"cost":4,"timing":"main","required_class_emblems":["civic","mystic"],"required_order":"aurora_conclave","text":"Impose a strict sequence on the next board exchange."}
+]

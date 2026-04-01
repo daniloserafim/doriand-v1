@@ -1,0 +1,5 @@
+[
+  {"id":"impulse_spark","name":"Impulse Spark","family":"impulse","level":1,"cost":0,"timing":"any","text":"A quick tactical spark from the grimoire."},
+  {"id":"impulse_barrier","name":"Impulse Barrier","family":"impulse","level":1,"cost":0,"timing":"any","text":"A brief defensive pulse from the grimoire."},
+  {"id":"impulse_rush","name":"Impulse Rush","family":"impulse","level":1,"cost":0,"timing":"any","text":"A brief burst of speed from the grimoire."}
+]

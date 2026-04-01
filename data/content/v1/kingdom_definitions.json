@@ -1,0 +1,8 @@
+[
+  {"id":"aurora_conclave","name":"Aurora Conclave","order":"aurora_conclave","primary_classes":["mystic","civic"],"virtues":["virtue_faith","virtue_resolve"]},
+  {"id":"cinder_crown","name":"Cinder Crown","order":"cinder_crown","primary_classes":["martial","wild"],"virtues":["virtue_glory","virtue_ambition"]},
+  {"id":"tide_union","name":"Tide Union","order":"tide_union","primary_classes":["craft","civic"],"virtues":["virtue_stewardship","virtue_craft"]},
+  {"id":"verdant_houses","name":"Verdant Houses","order":"verdant_houses","primary_classes":["wild","mystic"],"virtues":["virtue_patience","virtue_mercy"]},
+  {"id":"obsidian_circle","name":"Obsidian Circle","order":"obsidian_circle","primary_classes":["shadow","mystic"],"virtues":["virtue_cunning","virtue_ambition"]},
+  {"id":"gilded_compass","name":"Gilded Compass","order":"gilded_compass","primary_classes":["civic","craft"],"virtues":["virtue_stewardship","virtue_resolve"]}
+]

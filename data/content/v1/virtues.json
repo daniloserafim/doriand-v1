@@ -1,0 +1,11 @@
+[
+  {"id":"virtue_resolve","name":"Resolve","family":"virtue","text":"Hold the line under pressure."},
+  {"id":"virtue_mercy","name":"Mercy","family":"virtue","text":"Choose measured gains over excess."},
+  {"id":"virtue_cunning","name":"Cunning","family":"virtue","text":"Turn minor asymmetries into real leverage."},
+  {"id":"virtue_stewardship","name":"Stewardship","family":"virtue","text":"Protect long-term production and supply."},
+  {"id":"virtue_glory","name":"Glory","family":"virtue","text":"Commit visibly and force opponents to answer."},
+  {"id":"virtue_patience","name":"Patience","family":"virtue","text":"Delay payoff until the board bends your way."},
+  {"id":"virtue_craft","name":"Craft","family":"virtue","text":"Treat infrastructure as a winning tempo play."},
+  {"id":"virtue_faith","name":"Faith","family":"virtue","text":"Trust rituals and timing windows."},
+  {"id":"virtue_ambition","name":"Ambition","family":"virtue","text":"Push for stage-breaking advantages."}
+]

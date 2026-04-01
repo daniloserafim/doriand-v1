@@ -1,0 +1,37 @@
+{
+  "setup": {
+    "starting_grimoire_definition_ids": ["impulse_spark"],
+    "setup_relic_ids": [
+      "blessing_of_flames",
+      "sun_shard",
+      "moon_key",
+      "verdant_idol",
+      "tide_compass",
+      "ember_crown"
+    ]
+  },
+  "common_decks": {
+    "impulse": ["impulse_spark","impulse_spark","impulse_barrier","impulse_barrier","impulse_rush","impulse_rush"],
+    "relic": ["blessing_of_flames","sun_shard","moon_key","verdant_idol","tide_compass","ember_crown","frost_lantern","gale_spindle","ruin_talon","mirror_of_tides","auric_root","light_of_destiny"],
+    "sentinel": ["sentinel_watch","sentinel_patrol","sentinel_warden","sentinel_beacon","sentinel_outrider"],
+    "chaos": ["chaos_quiet_market","chaos_sudden_fog","chaos_relic_whisper","chaos_totem_surge","chaos_stormfront","chaos_common_tithe","chaos_ash_rain","chaos_open_vaults","chaos_tide_pull","chaos_broken_accord","chaos_whiteout","chaos_pilgrim_song","chaos_salt_tax","chaos_echoing_horns","chaos_lantern_quake","chaos_secret_route","chaos_border_fair","chaos_grain_glut","chaos_watchtower_spark","chaos_sky_crack"]
+  },
+  "standard_pools": [
+    {
+      "id": "v1_standard",
+      "entries": [
+        {"card_id":"hearthclad_squire","quantity":2},{"card_id":"emberpeak_raider","quantity":2},{"card_id":"tideglass_courier","quantity":2},{"card_id":"grovebound_keeper","quantity":2},{"card_id":"aurora_cantor","quantity":2},{"card_id":"obsidian_tracker","quantity":2},{"card_id":"gilded_envoy","quantity":2},{"card_id":"brineforged_sentinel","quantity":2},{"card_id":"ashwing_drake","quantity":2},{"card_id":"rootmaw_hulker","quantity":2},
+        {"card_id":"survey","quantity":2},{"card_id":"barter","quantity":2},{"card_id":"scout","quantity":2},{"card_id":"charter","quantity":2},{"card_id":"levy","quantity":2},{"card_id":"harvest_rite","quantity":2},{"card_id":"tithe","quantity":2},{"card_id":"banner_march","quantity":2},{"card_id":"forge_bond","quantity":2},{"card_id":"supply_cache","quantity":2},{"card_id":"omenscribe","quantity":2},{"card_id":"border_tax","quantity":2},{"card_id":"royal_claim","quantity":2},{"card_id":"vault_raid","quantity":2},{"card_id":"charge","quantity":2},{"card_id":"sack","quantity":2},{"card_id":"ember_lattice","quantity":2},{"card_id":"moonlit_bargain","quantity":2},{"card_id":"river_omens","quantity":2},{"card_id":"crown_decree","quantity":2},
+        {"card_id":"sunsteel_halberd","quantity":1},{"card_id":"moon_key_focus","quantity":1},{"card_id":"verdant_buckler","quantity":1},{"card_id":"tide_compass_rig","quantity":1},{"card_id":"ember_crown_mail","quantity":1},{"card_id":"frost_lantern_focus","quantity":1},{"card_id":"obsidian_claw","quantity":1},{"card_id":"gilded_seal_matrix","quantity":1},{"card_id":"aurora_choir_bell","quantity":1},{"card_id":"reefknife_harness","quantity":1},{"card_id":"rootplate_yoke","quantity":1},{"card_id":"cinder_ram","quantity":1},{"card_id":"shadowglass_shroud","quantity":1},{"card_id":"wayfinder_torque","quantity":1},{"card_id":"stormwake_anchor","quantity":1},
+        {"card_id":"fortify","quantity":1},{"card_id":"ward_line","quantity":1},{"card_id":"citadel_plan","quantity":1},{"card_id":"last_bastion","quantity":1},{"card_id":"ash_moat","quantity":1},{"card_id":"harbor_chain","quantity":1},{"card_id":"glowhearth","quantity":1},{"card_id":"granary_ledger","quantity":1},{"card_id":"watchfire_ring","quantity":1},{"card_id":"stone_reservoir","quantity":1},{"card_id":"toll_keep","quantity":1},{"card_id":"march_drill","quantity":1},{"card_id":"signal_beacon","quantity":1},{"card_id":"treaty_hall","quantity":1},{"card_id":"salt_vault","quantity":1},{"card_id":"rune_sluice","quantity":1},{"card_id":"banner_school","quantity":1},{"card_id":"garrison_drum","quantity":1},{"card_id":"writ_of_passage","quantity":1},{"card_id":"deep_stores","quantity":1},{"card_id":"civic_chancery","quantity":1},{"card_id":"bastion_hooks","quantity":1},{"card_id":"ember_furnace","quantity":1},{"card_id":"shore_patent","quantity":1},{"card_id":"oath_archive","quantity":1}
+      ]
+    }
+  ],
+  "stage_profiles": [
+    {"stage_number":1,"stage_name":"stage_1","standard_pool_id":"v1_standard","level_override":1,"capacities":{"inventory":2,"grimoire":1,"fortress":2,"dungeon":1,"pact":1}},
+    {"stage_number":2,"stage_name":"stage_2","standard_pool_id":"v1_standard","level_override":2,"capacities":{"inventory":3,"grimoire":1,"fortress":3,"dungeon":1,"pact":1}},
+    {"stage_number":3,"stage_name":"stage_3","standard_pool_id":"v1_standard","level_override":3,"capacities":{"inventory":3,"grimoire":2,"fortress":3,"dungeon":2,"pact":2}},
+    {"stage_number":4,"stage_name":"stage_4","standard_pool_id":"v1_standard","level_override":4,"capacities":{"inventory":4,"grimoire":2,"fortress":4,"dungeon":2,"pact":2}},
+    {"stage_number":5,"stage_name":"stage_5","standard_pool_id":"v1_standard","level_override":5,"capacities":{"inventory":4,"grimoire":3,"fortress":4,"dungeon":3,"pact":3}}
+  ]
+}

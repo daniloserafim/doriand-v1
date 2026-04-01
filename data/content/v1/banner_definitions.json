@@ -1,0 +1,7 @@
+[
+  {"id":"paladin","name":"Paladin","scope":"achievement","vp_value":3,"text":"Granted once to the first player who obtains a conquered relic during live play."},
+  {"id":"unifier","name":"Unifier","scope":"network","vp_value":3,"text":"Awarded to the player with the largest connected bridge chain of at least 2 bridges."},
+  {"id":"expansionist","name":"Expansionist","scope":"siege","vp_value":3,"text":"Awarded to the player with the largest siege measured by enclosed terrains."},
+  {"id":"glorious_soldier","name":"Glorious Soldier","scope":"creature","vp_value":3,"text":"Belongs to the living creature with the most bravery and moves when that lead changes."},
+  {"id":"merciless","name":"Merciless","scope":"achievement","vp_value":3,"text":"Claimed permanently by any player who performs a tactical suppression involving at least one enemy fortress."}
+]

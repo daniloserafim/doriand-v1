@@ -1,0 +1,21 @@
+{
+  "content_version": "v1",
+  "content_name": "Doriand V1",
+  "files": {
+    "creature_cards": "res://data/content/v1/cards/creature_cards.json",
+    "magic_cards": "res://data/content/v1/cards/magic_cards.json",
+    "artifact_cards": "res://data/content/v1/cards/artifact_cards.json",
+    "upgrade_cards": "res://data/content/v1/cards/upgrade_cards.json",
+    "impulse_cards": "res://data/content/v1/cards/impulse_cards.json",
+    "relic_cards": "res://data/content/v1/cards/relic_cards.json",
+    "sentinel_cards": "res://data/content/v1/cards/sentinel_cards.json",
+    "chaos_cards": "res://data/content/v1/cards/chaos_cards.json",
+    "virtues": "res://data/content/v1/virtues.json",
+    "terrain_definitions": "res://data/content/v1/terrain_definitions.json",
+    "kingdom_definitions": "res://data/content/v1/kingdom_definitions.json",
+    "banner_definitions": "res://data/content/v1/banner_definitions.json",
+    "construction_definitions": "res://data/content/v1/construction_definitions.json",
+    "marker_definitions": "res://data/content/v1/marker_definitions.json",
+    "stage_decks": "res://data/content/v1/stage_decks.json"
+  }
+}

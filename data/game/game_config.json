@@ -1,0 +1,14 @@
+{
+  "match_seed": 104729,
+  "player_count": 2,
+  "starting_hand_size": 7,
+  "max_turn_duration_seconds": 60,
+  "stage_count": 5,
+  "initial_stage_hand_size": 7,
+  "content_manifest_path": "res://data/content/v1/content_manifest.json",
+  "board_definition": {
+    "shape": "large_hex_4_5",
+    "outer_side_lengths": [4, 5],
+    "tile_count": 52
+  }
+}

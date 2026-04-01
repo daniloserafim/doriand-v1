@@ -1,0 +1,19 @@
+{
+  "board_terrain_counts": {
+    "crystal_desert": 6,
+    "forest": 10,
+    "snowy_mountain": 4,
+    "volcanic_mountain": 4,
+    "prairie": 7,
+    "water": 21
+  },
+  "terrain_definitions": [
+    {"id":"crystal_desert","name":"Crystal Desert","resource_options":["CR","PX"],"food":false},
+    {"id":"forest","name":"Forest","resource_options":["BA","PE"],"food":true},
+    {"id":"snowy_mountain","name":"Snowy Mountain","resource_options":["MI","RU"],"food":false},
+    {"id":"volcanic_mountain","name":"Volcanic Mountain","resource_options":["AG","ES"],"food":true},
+    {"id":"prairie","name":"Prairie","resource_options":["GA","OU"],"food":false},
+    {"id":"water_lake","name":"Lake","resource_options":["MA","SR"],"food":false},
+    {"id":"water_sea","name":"Sea","resource_options":["DM","PD"],"food":false}
+  ]
+}

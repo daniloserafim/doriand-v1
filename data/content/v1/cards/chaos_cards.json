@@ -1,0 +1,22 @@
+[
+  {"id":"chaos_quiet_market","name":"Quiet Market","family":"chaos","level":1,"timing":"event","chaos_effect":"gain_ou_active","text":"The active player gains 1 OU."},
+  {"id":"chaos_sudden_fog","name":"Sudden Fog","family":"chaos","level":1,"timing":"event","chaos_effect":"pause_timer","text":"The main turn timer pauses until the draw step."},
+  {"id":"chaos_relic_whisper","name":"Relic Whisper","family":"chaos","level":1,"timing":"event","chaos_effect":"gain_pd_active","text":"The active player gains 1 PD."},
+  {"id":"chaos_totem_surge","name":"Totem Surge","family":"chaos","level":1,"timing":"event","chaos_effect":"move_totem","text":"Move the totem and resolve it immediately."},
+  {"id":"chaos_stormfront","name":"Stormfront","family":"chaos","level":1,"timing":"event","chaos_effect":"move_storm","text":"Move the storm and resolve it immediately."},
+  {"id":"chaos_common_tithe","name":"Common Tithe","family":"chaos","level":1,"timing":"event","chaos_effect":"all_gain_ou","text":"Each player gains 1 OU."},
+  {"id":"chaos_ash_rain","name":"Ash Rain","family":"chaos","level":1,"timing":"event","chaos_effect":"move_storm","text":"Dark ash follows the storm path."},
+  {"id":"chaos_open_vaults","name":"Open Vaults","family":"chaos","level":1,"timing":"event","chaos_effect":"gain_ou_active","text":"Loose stores spill into the active player's hands."},
+  {"id":"chaos_tide_pull","name":"Tide Pull","family":"chaos","level":1,"timing":"event","chaos_effect":"move_totem","text":"The tide drags attention toward a new tile."},
+  {"id":"chaos_broken_accord","name":"Broken Accord","family":"chaos","level":1,"timing":"event","chaos_effect":"all_gain_ou","text":"Every court takes a short-term concession."},
+  {"id":"chaos_whiteout","name":"Whiteout","family":"chaos","level":1,"timing":"event","chaos_effect":"pause_timer","text":"Play slows while visibility collapses."},
+  {"id":"chaos_pilgrim_song","name":"Pilgrim Song","family":"chaos","level":1,"timing":"event","chaos_effect":"gain_pd_active","text":"A stray hymn sharpens the active player's resolve."},
+  {"id":"chaos_salt_tax","name":"Salt Tax","family":"chaos","level":1,"timing":"event","chaos_effect":"all_gain_ou","text":"The market absorbs the blow evenly."},
+  {"id":"chaos_echoing_horns","name":"Echoing Horns","family":"chaos","level":1,"timing":"event","chaos_effect":"move_totem","text":"March signals draw the totem into motion."},
+  {"id":"chaos_lantern_quake","name":"Lantern Quake","family":"chaos","level":1,"timing":"event","chaos_effect":"move_storm","text":"A shaking beacon line ripples into bad weather."},
+  {"id":"chaos_secret_route","name":"Secret Route","family":"chaos","level":1,"timing":"event","chaos_effect":"gain_pd_active","text":"The active player finds a hidden passage token."},
+  {"id":"chaos_border_fair","name":"Border Fair","family":"chaos","level":1,"timing":"event","chaos_effect":"gain_ou_active","text":"An unexpected fair turns tension into opportunity."},
+  {"id":"chaos_grain_glut","name":"Grain Glut","family":"chaos","level":1,"timing":"event","chaos_effect":"all_gain_ou","text":"Abundance briefly softens every position."},
+  {"id":"chaos_watchtower_spark","name":"Watchtower Spark","family":"chaos","level":1,"timing":"event","chaos_effect":"move_totem","text":"A distant signal sets the marker line humming."},
+  {"id":"chaos_sky_crack","name":"Sky Crack","family":"chaos","level":1,"timing":"event","chaos_effect":"move_storm","text":"A hard split in the weather front rolls onward."}
+]

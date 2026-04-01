@@ -1,0 +1,7 @@
+[
+  {"id":"sentinel_watch","name":"Sentinel Watch","family":"sentinel","level":1,"timing":"passive","text":"A sentinel keeps a border under watch."},
+  {"id":"sentinel_patrol","name":"Sentinel Patrol","family":"sentinel","level":1,"timing":"passive","text":"A sentinel patrol sweeps a route."},
+  {"id":"sentinel_warden","name":"Sentinel Warden","family":"sentinel","level":1,"timing":"passive","text":"A sentinel warden locks down a threatened fortress."},
+  {"id":"sentinel_beacon","name":"Sentinel Beacon","family":"sentinel","level":1,"timing":"passive","text":"A sentinel beacon warns your line before the hit lands."},
+  {"id":"sentinel_outrider","name":"Sentinel Outrider","family":"sentinel","level":1,"timing":"passive","text":"A sentinel outrider tests gaps and closes them fast."}
+]

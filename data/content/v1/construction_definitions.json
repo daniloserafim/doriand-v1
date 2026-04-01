@@ -1,0 +1,10 @@
+[
+  {"id":"wall","name":"Wall","kind":"edge_structure","cost":{"PE":1,"BA":1,"SR":1},"defense_value":25,"limit":20},
+  {"id":"bridge","name":"Bridge","kind":"edge_structure","cost":{"PE":2,"BA":2,"SR":3},"defense_value":30,"limit":5},
+  {"id":"guard_post","name":"Guard Post","kind":"vertex_structure","cost":{"BA":1,"MA":1,"SR":1},"defense_value":20,"limit":3},
+  {"id":"camp","name":"Camp","kind":"fortress","production_amount":1,"defense_bonus":1,"cost":{"AL":1,"AG":1,"MA":1,"SR":1},"defense_value":15,"limit":4},
+  {"id":"tower","name":"Tower","kind":"fortress","production_amount":2,"defense_bonus":1,"cost":{"PE":2,"BA":2,"CR":1,"SR":3},"defense_value":35,"limit":4,"upgrades_from":"camp"},
+  {"id":"castle","name":"Castle","kind":"fortress","production_amount":3,"defense_bonus":2,"cost":{"PE":2,"CR":2,"MA":2,"BA":1,"AG":1,"SR":5},"defense_value":50,"limit":4,"upgrades_from":"tower"},
+  {"id":"dungeon","name":"Dungeon","kind":"support","production_amount":0,"defense_bonus":1},
+  {"id":"ruin","name":"Ruin","kind":"neutral","production_amount":0,"defense_bonus":0}
+]

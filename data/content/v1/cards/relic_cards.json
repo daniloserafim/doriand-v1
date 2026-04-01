@@ -1,0 +1,14 @@
+[
+  {"id":"blessing_of_flames","name":"Blessing of Flames","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"Your fortresses may choose from all normally available adjacent resources at production time."},
+  {"id":"sun_shard","name":"Sun Shard","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A radiant relic of the setup draft."},
+  {"id":"moon_key","name":"Moon Key","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A quiet relic of hidden routes."},
+  {"id":"verdant_idol","name":"Verdant Idol","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A relic tied to fertile lands."},
+  {"id":"tide_compass","name":"Tide Compass","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A relic that favors moving waters."},
+  {"id":"ember_crown","name":"Ember Crown","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A relic that remembers old heat."},
+  {"id":"frost_lantern","name":"Frost Lantern","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A relic that cuts through whiteout fog."},
+  {"id":"gale_spindle","name":"Gale Spindle","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A relic that steadies movement during sudden shifts."},
+  {"id":"ruin_talon","name":"Ruin Talon","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A chipped relic prized by fortress scavengers."},
+  {"id":"mirror_of_tides","name":"Mirror of Tides","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A tidal mirror that rewards careful timing."},
+  {"id":"auric_root","name":"Auric Root","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"A living relic that binds wealth to soil."},
+  {"id":"light_of_destiny","name":"Light of Destiny","family":"relic","level":1,"timing":"passive","vp_value":3,"text":"Its active owner resolves combat agility and flee destination ties instead of rolling 1D20."}
+]
