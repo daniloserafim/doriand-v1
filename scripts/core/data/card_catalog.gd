@@ -1,6 +1,8 @@
 extends RefCounted
 class_name CardCatalog
 
+const Log := preload("res://scripts/core/debug/logger.gd")
+
 const CARD_COLLECTION_KEYS := [
 	"creature_cards",
 	"magic_cards",
@@ -67,6 +69,7 @@ var validation_warnings: Array[String] = []
 
 func load_from_file(path: String) -> CardCatalog:
 	_reset()
+	Log.log("Loading card catalog.", "content", {"manifest_path": path})
 	var manifest_payload = _load_json_file(path, "content manifest")
 	if typeof(manifest_payload) != TYPE_DICTIONARY:
 		_error("Content manifest must be a JSON object at %s." % path)
@@ -90,6 +93,14 @@ func load_from_file(path: String) -> CardCatalog:
 	_load_marker_definitions(String(files.get("marker_definitions", "")))
 	_load_stage_decks(String(files.get("stage_decks", "")))
 	_validate_cross_references()
+	Log.log("Card catalog load finished.", "content", {
+		"manifest_path": path,
+		"content_name": content_name,
+		"content_version": content_version,
+		"error_count": validation_errors.size(),
+		"warning_count": validation_warnings.size(),
+		"is_valid": is_valid(),
+	})
 	return self
 
 func is_valid() -> bool:
@@ -553,9 +564,10 @@ func _load_json_file(path: String, label: String):
 
 func _error(message: String) -> void:
 	validation_errors.append(message)
-	push_error(message)
+	Log.error(message, "content_validation")
 
 func _warning(message: String) -> void:
 	if validation_warnings.has(message):
 		return
 	validation_warnings.append(message)
+	Log.warn(message, "content_validation")

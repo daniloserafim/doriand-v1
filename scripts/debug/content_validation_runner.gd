@@ -1,5 +1,7 @@
 extends SceneTree
 
+const Log := preload("res://scripts/core/debug/logger.gd")
+
 func _initialize() -> void:
 	var loader := GameConfigLoader.new()
 	var config := loader.load_from_file("res://data/game/game_config.json")
@@ -19,9 +21,9 @@ func _initialize() -> void:
 				failures.append("Stage %d contains a card with incorrect stage_level metadata." % stage_number)
 				break
 	if failures.is_empty():
-		print("content_validation_runner: V1 content validated successfully")
+		Log.log("content_validation_runner: V1 content validated successfully", "debug_runner")
 		quit(0)
 		return
 	for failure in failures:
-		push_error(failure)
+		Log.error(failure, "debug_runner")
 	quit(1)

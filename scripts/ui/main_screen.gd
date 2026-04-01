@@ -1,5 +1,7 @@
 extends Control
 
+const Log := preload("res://scripts/core/debug/logger.gd")
+
 var _controller := MatchController.new()
 var _board_view := BoardView.new()
 
@@ -49,11 +51,16 @@ var _pass_overlay_label := RichTextLabel.new()
 var _pass_overlay_button := Button.new()
 
 func _ready() -> void:
+	Log.log("Main screen ready started.", "scene")
 	_build_layout()
 	_seed_input.text = "104729"
 	_controller.boot()
 	set_process(true)
 	_refresh()
+	Log.log("Main screen ready completed.", "scene", {
+		"boot_failed": _controller.get_match_state() == null,
+		"boot_error_count": _controller.get_boot_errors().size(),
+	})
 
 func _process(delta: float) -> void:
 	if not _match_started:
@@ -297,6 +304,7 @@ func _on_menu_validation_toggled(pressed: bool) -> void:
 
 func _on_start_match_pressed() -> void:
 	var seed_value := _seed_input.text.to_int()
+	Log.log("Start match requested from UI.", "ui", {"seed": seed_value})
 	_controller.rebuild_with_seed(seed_value)
 	_match_started = true
 	_viewer_player_id = ""
@@ -319,6 +327,9 @@ func _refresh() -> void:
 		return
 	var match_state := _controller.get_match_state()
 	if match_state == null:
+		Log.error("Main screen refresh detected a null match state.", "scene", {
+			"boot_errors": _controller.get_boot_errors(),
+		})
 		_summary_label.text = "Content validation failed. Match boot aborted."
 		_phase_label.text = ""
 		_prompt_label.text = "\n".join(_controller.get_boot_errors())
@@ -426,6 +437,11 @@ func _on_pass_overlay_confirmed() -> void:
 
 func _set_result(result: Dictionary) -> void:
 	_latest_result = result.duplicate(true)
+	var result_type := String(_latest_result.get("result_type", "unknown"))
+	if result_type == "validation_failure":
+		Log.warn("UI received validation failure result.", "ui_result", _latest_result)
+	else:
+		Log.log("UI updated latest result.", "ui_result", _latest_result)
 	_refresh()
 
 func _get_private_zone_visibility(player_id: String) -> Dictionary:
