@@ -1,0 +1,63 @@
+# Doriand V1 runtime log
+# Generated at 2026-04-01 12:18:25 UTC
+# Engine debugger/editor messages are not fully capturable from project code.
+# Use CLI stdout/stderr capture to preserve those messages alongside this file.
+
+[2026-04-01 12:18:25] [INFO] [startup] Logger initialized. | {
+"cmdline": PackedStringArray(),
+"engine": {
+"build": "official",
+"hash": "14d19694e0c88a3f9e82d899a0400f27a24c176e",
+"hex": 263681,
+"major": 4,
+"minor": 6,
+"patch": 1,
+"status": "stable",
+"string": "4.6.1-stable (official)",
+"timestamp": 0
+},
+"headless": true,
+"log_file": "/Users/serafim/Doriand/godot_project/doriand_v1/logs/current.log"
+}
+[2026-04-01 12:18:25] [INFO] [startup] Logger attached to the scene tree.
+[2026-04-01 12:18:25] [INFO] [scene] Main screen ready started.
+[2026-04-01 12:18:25] [INFO] [match_boot] Match controller boot started. | {
+"debug_seed_override": -1
+}
+[2026-04-01 12:18:25] [INFO] [config] Loading game config. | {
+"path": "res://data/game/game_config.json"
+}
+[2026-04-01 12:18:25] [INFO] [config] Game config loaded. | {
+"board_definition": {
+"outer_side_lengths": [4.0, 5.0],
+"shape": "large_hex_4_5",
+"tile_count": 52.0
+},
+"content_manifest_path": "res://data/content/v1/content_manifest.json",
+"initial_stage_hand_size": 7,
+"match_seed": 104729,
+"max_turn_duration_seconds": 60,
+"player_count": 2,
+"stage_count": 5,
+"starting_hand_size": 7
+}
+[2026-04-01 12:18:25] [INFO] [content] Loading card catalog. | {
+"manifest_path": "res://data/content/v1/content_manifest.json"
+}
+[2026-04-01 12:18:25] [INFO] [content] Card catalog load finished. | {
+"content_name": "Doriand V1",
+"content_version": "v1",
+"error_count": 0,
+"is_valid": true,
+"manifest_path": "res://data/content/v1/content_manifest.json",
+"warning_count": 0
+}
+[2026-04-01 12:18:25] [INFO] [match_boot] Match controller boot completed. | {
+"match_id": "seed_104729",
+"players": 2,
+"seed": 104729
+}
+[2026-04-01 12:18:25] [INFO] [scene] Main screen ready completed. | {
+"boot_error_count": 0,
+"boot_failed": false
+}

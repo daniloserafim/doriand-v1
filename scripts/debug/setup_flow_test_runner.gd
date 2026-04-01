@@ -1,5 +1,7 @@
 extends SceneTree
 
+const Log := preload("res://scripts/core/debug/logger.gd")
+
 func _initialize() -> void:
 	var failures: Array[String] = []
 	_run_test("content_validation", Callable(self, "_test_content_validation"), failures)
@@ -9,11 +11,11 @@ func _initialize() -> void:
 	_run_test("timer_auto_resolution", Callable(self, "_test_timer_auto_resolution"), failures)
 	_run_test("stage_transition", Callable(self, "_test_stage_transition"), failures)
 	if failures.is_empty():
-		print("setup_flow_test_runner: all tests passed")
+		Log.log("setup_flow_test_runner: all tests passed", "debug_runner")
 		quit(0)
 		return
 	for failure in failures:
-		push_error(failure)
+		Log.error(failure, "debug_runner")
 	quit(1)
 
 func _run_test(label: String, callback: Callable, failures: Array[String]) -> void:

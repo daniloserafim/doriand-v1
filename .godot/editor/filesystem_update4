@@ -1,0 +1,5 @@
+res://scripts/app/match_controller.gd
+res://scripts/core/data/card_catalog.gd
+res://scripts/core/data/game_config_loader.gd
+res://scripts/core/random/random_provider.gd
+res://scripts/ui/main_screen.gd
