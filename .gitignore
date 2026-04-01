@@ -1,0 +1,26 @@
+# Godot
+
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+*.translation
+
+# Logs
+
+logs/
+*.log
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# IDE
+
+.idea/
+
+# Temp
+
+*.tmp
+*.cache
